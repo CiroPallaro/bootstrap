@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(255, 179, 16) ;
+}
+
+#adicional{
+    font-size: 2.3rem;
+    margin-left: 1rem;
+}
+
+#detalles{
+    
+    width: 12rem;
+    font-size: 1.2rem;
+}
+
+#footer{
+    font-size: 1.3rem;
+    
+}
+
+@media(min-width: 576px){
+    #parrillada{
+        justify-content: center;
+        flex-direction: column;
+        margin-bottom: 2rem;
+        align-items: center;
+    }
+    #adicional{
+        text-align: center;
+    }
+    #img{
+        width: 100%;
+    }
+
+    .comple-info{
+        display: flex;
+        justify-content: center;
+        font-size: 1.1rem;
+    }
+
+    #complementos{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        font-size: 1.2rem;
+    }
+
+    #complemento-a{
+        justify-content: center;
+    }
+
+    #complemento-b{
+        justify-content: center;
+    }
+
+    #mas-detalles{
+        display: flex;
+        justify-content: center;
+    }
+}
+
+@media(min-width: 992px){
+    #parrillada{
+        flex-direction: row;
+    }
+}
